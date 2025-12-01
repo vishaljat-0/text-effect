@@ -1,0 +1,57 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+body, html {
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+}
+
+/* Outer main */
+.outer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #312a2c, #472f2b);
+    animation: bgAnim 10s ease infinite alternate;
+}
+
+/* Background animation */
+@keyframes bgAnim {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Inner main */
+.inner {
+    /* padding: 30px 60px; */
+    /* border-radius: 20px; */
+    /* background: rgba(0,0,0,0.5); */
+    color: white;
+    text-align: center;
+    /* box-shadow: 0 0 30px rgba(255,255,255,0.2); */
+    backdrop-filter: blur(10px);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.inner:hover {
+    transform: scale(1.05);
+    /* box-shadow: 0 0 50px rgba(255,255,255,0.5); */
+}
+
+/* Paragraph */
+p {
+    font-size: 20px;
+    font-weight: 600;
+    color: #17a512;
+    /* text-shadow: 0 0 5px #ff4b2b, 0 0 10px #ff416c, 0 0 20px #ff4b2b; */
+    transition: all 0.2s ease;
+    cursor: default;
+}
